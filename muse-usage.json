@@ -1,9 +1,9 @@
 {
   "additional_tokens_left": "3B",
   "plan": "free",
-  "reset_at": "2026-12-07T09:38:00+09:00",
-  "reset_in_days": 0,
-  "updated_at": "2026-12-07T09:38:16+09:00",
-  "weekly_remaining_pct": 58,
-  "weekly_used_pct": 42
+  "reset_at": "2026-12-14T09:38:00+09:00",
+  "reset_in_days": 7,
+  "updated_at": "2026-12-07T09:53:15+09:00",
+  "weekly_remaining_pct": 100,
+  "weekly_used_pct": 0
 }
